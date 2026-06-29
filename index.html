@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TicTacToe</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <script src="script.js" defer></script>
+    <div class="header">TicTacToe</div>
+    <div class="content">
+        <div class="board"></div>
+        <div class="inputs">
+            <button id="start" class="startGame">Start/Restart Game</button>
+            <form id="setNames" class="setNames">
+                <label for="playerX">Player X Name</label>
+                <input id="playerX" name="playerX" required>
+                <label for="playerO">Player O Name</label>
+                <input id="playerO" name="playerO" required>
+                <button class="link-connect" type="submit">Set Names</button>
+            </form>
+            <ul>
+                <li id="xWins" class="gameScore">Player X Wins: 0</li>
+                <li id="oWins" class="gameScore">Player O Wins: 0</li>
+                <li id="draws" class="gameScore">Draws: 0</li>
+            </ul>
+        </div>
+    </div> 
+</body>
+</html>
